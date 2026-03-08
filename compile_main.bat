@@ -1,0 +1,1 @@
+gcc src\main.c src\database.c src\basic_file_io.c src\run_script.c src\vector.c -o bin\main

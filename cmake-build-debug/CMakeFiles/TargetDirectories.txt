@@ -1,0 +1,3 @@
+D:/Projects/SQL/cmake-build-debug/CMakeFiles/SQL.dir
+D:/Projects/SQL/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/Projects/SQL/cmake-build-debug/CMakeFiles/rebuild_cache.dir

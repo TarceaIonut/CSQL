@@ -1,0 +1,46 @@
+drop database if test;
+drop database if muie;
+
+create database test;
+
+goto database test;
+
+create table test_table1 (
+    value_int int,
+    value_string string,
+    static_string char_100,
+    value_string2 string
+);
+
+create table test_table2 (
+    value_int int,
+    value_string string,
+    static_string char_100,
+    value_string2 string
+);
+
+create database muie;
+
+goto database muie;
+
+create table muie_dan(
+    nr_muie int,
+    pret_muie int,
+    ce_muie string
+);
+
+create table muie_antena1(
+    nr_muncitori int,
+);
+
+goto database test;
+insert into test_table1 value_int, static_string, value_string, value_string2  values -10, "11", "12sdffsf", "13sadad"
+
+insert into test_table1 value_int, value_string, value_string2, static_string values 10, "nigga", "nigger", "fag", 20, "21", "22", "23"
+
+select value_int, value_string, value_string2, static_string from test_table1
+
+select value_string, value_string2, value_int from test_table1
+
+drop database test;
+drop database muie;

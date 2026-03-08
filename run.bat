@@ -1,0 +1,1 @@
+cls && compile_main.bat && bin\main.exe %*

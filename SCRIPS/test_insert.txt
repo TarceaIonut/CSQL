@@ -1,0 +1,4 @@
+goto database test; 
+--printCDB
+insert into test_table1 value_int, value_string, value_string2, static_string values 10, "nigga", "nigger", "fag"
+select value_int, value_string, value_string2, static_string from test_table1

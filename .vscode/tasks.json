@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build database project",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g", 
+                "src\\main.c",
+                "src\\database.c",
+                "src\\basic_file_io.c",
+                "src\\run_script.c",
+                "src\\vector.c",
+                "-o",
+                "${workspaceFolder}\\bin\\main.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
